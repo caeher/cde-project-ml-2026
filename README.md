@@ -1,5 +1,7 @@
 # Detección de Toxicidad y Discurso de Odio en Redes Sociales — El Salvador
 
+> **Reproducir los resultados de la tesina y el paper:** ver [`REPRODUCIR.md`](REPRODUCIR.md). Entregas de cada etapa: [`docs/entregas/`](docs/entregas/).
+
 Los [aportes de Julio](prototype/README.md) incluyen sus prototipos, datasets e
 informes. La API y sus scripts comparten la carga de XLM-R: si no hay pesos de
 RoBERTuito y no se define `API_MODELO_DEFAULT`, la API utiliza XLM-R local o la
