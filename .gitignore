@@ -1,6 +1,8 @@
 # Datos sensibles / pesados
 data/sources/stage1_corpus/*
 data/annotation/stage1/*
+# Revalidación de la Etapa I: solo etiquetas, sin texto de las publicaciones
+!data/annotation/stage1/revalidacion_2026-11/
 data/history/v1.0.0/*
 data/sources/external/*
 !data/**/.gitkeep
