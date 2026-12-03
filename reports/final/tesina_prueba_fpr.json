@@ -1,0 +1,18 @@
+{
+ "fpr_roberta": 0.08926919518963922,
+ "fpr_xlmr_hateval": 0.11933395004625347,
+ "diferencia": 0.03006475485661425,
+ "ic_texto": [
+  0.017,
+  0.044
+ ],
+ "ic_hilo": [
+  0.012,
+  0.05
+ ],
+ "solo_roberta": 74,
+ "solo_xlmr": 139,
+ "p_mcnemar": 9.982435463844624e-06,
+ "n_no_toxico": 2162,
+ "conglomerados": 80
+}
